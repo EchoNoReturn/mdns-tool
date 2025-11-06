@@ -1,0 +1,7 @@
+name: "printer1"
+type: "_http._tcp"
+port: 9100
+domain: "local."
+txt:
+  - "model=HP"
+  - "location=office"
